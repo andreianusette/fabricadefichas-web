@@ -16,9 +16,12 @@
   <url><loc>https://fabricadefichas.es/fichas/1-primaria/matematicas/anterior-y-posterior-hasta-19/</loc></url>
   <url><loc>https://fabricadefichas.es/fichas/1-primaria/matematicas/decenas-y-unidades-con-barritas/</loc></url>
   <url><loc>https://fabricadefichas.es/fichas/1-primaria/matematicas/decenas-y-unidades-con-abaco/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/2-primaria/matematicas/resta-con-llevada/</loc></url>
   <url><loc>https://fabricadefichas.es/fichas/2-primaria/matematicas/centenas-decenas-y-unidades-con-regletas/</loc></url>
   <url><loc>https://fabricadefichas.es/fichas/2-primaria/matematicas/centenas-decenas-y-unidades-con-abaco/</loc></url>
   <url><loc>https://fabricadefichas.es/fichas/3-primaria/matematicas/calculo-mental-multiplicaciones/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/3-primaria/matematicas/coloca-y-suma/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/3-primaria/matematicas/division-por-dos-cifras/</loc></url>
   <url><loc>https://fabricadefichas.es/fichas/3-primaria/matematicas/compara-fracciones-con-ayuda/</loc></url>
   <url><loc>https://fabricadefichas.es/fichas/3-primaria/matematicas/fracciones-equivalentes/</loc></url>
   <url><loc>https://fabricadefichas.es/fichas/3-primaria/matematicas/fraccion-de-una-cantidad/</loc></url>
@@ -28,6 +31,8 @@
   <url><loc>https://fabricadefichas.es/fichas/1-primaria/matematicas/comparar-numeros-de-dos-cifras/</loc></url>
   <url><loc>https://fabricadefichas.es/fichas/1-primaria/matematicas/comparar-verdadero-o-falso-dos-cifras/</loc></url>
   <url><loc>https://fabricadefichas.es/fichas/1-primaria/matematicas/rodea-el-mayor/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/1-primaria/matematicas/descomposicion-decenas-y-unidades/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/2-primaria/matematicas/descomposicion-centenas-decenas-y-unidades/</loc></url>
   <url><loc>https://fabricadefichas.es/fichas/2-primaria/matematicas/comparar-numeros-de-tres-cifras/</loc></url>
   <url><loc>https://fabricadefichas.es/fichas/2-primaria/matematicas/comparar-verdadero-o-falso-tres-cifras/</loc></url>
   <url><loc>https://fabricadefichas.es/fichas/2-primaria/matematicas/series-numericas/</loc></url>
@@ -41,6 +46,9 @@
   <url><loc>https://fabricadefichas.es/fichas/1-primaria/matematicas/cuenta-y-suma-con-dibujos/</loc></url>
   <url><loc>https://fabricadefichas.es/fichas/1-primaria/matematicas/sumas-sin-llevada/</loc></url>
   <url><loc>https://fabricadefichas.es/fichas/1-primaria/matematicas/sumas-y-restas-sin-llevada/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/1-primaria/matematicas/coloca-y-suma-sin-llevada/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/1-primaria/matematicas/coloca-y-suma-con-llevada/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/1-primaria/matematicas/coloca-y-resta-sin-llevada/</loc></url>
   <url><loc>https://fabricadefichas.es/fichas/2-primaria/matematicas/sumas-y-restas-tres-cifras/</loc></url>
   <url><loc>https://fabricadefichas.es/fichas/3-primaria/matematicas/sumas-y-restas-cuatro-cifras/</loc></url>
   <url><loc>https://fabricadefichas.es/fichas/1-primaria/matematicas/que-numero-falta-suma/</loc></url>
@@ -180,4 +188,84 @@
   <url><loc>https://fabricadefichas.es/fichas/1-primaria/matematicas/que-numero-falta-suma-una-cifra/</loc></url>
   <url><loc>https://fabricadefichas.es/fichas/1-primaria/matematicas/que-numero-falta-resta-una-cifra/</loc></url>
   <url><loc>https://fabricadefichas.es/fichas/1-primaria/matematicas/doble-triple-y-mitad-con-dibujos/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/1-primaria/matematicas/cuadro-numerico-estimacion-y-relacion-suma-resta/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/1-primaria/matematicas/reparto-en-grupos/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/1-primaria/matematicas/ordena-y-une-numeros/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/1-primaria/matematicas/test-sumas-y-restas-hasta-20/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/1-primaria/matematicas/restas-con-prueba-sin-ayuda/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/1-primaria/matematicas/ubica-en-la-recta-hasta-20/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/1-primaria/matematicas/ubica-en-la-recta-dos-cifras/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/1-primaria/matematicas/une-el-dibujo-con-su-suma/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/1-primaria/matematicas/une-dibujos-numero-y-cubitos/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/2-primaria/matematicas/reparto-con-resto/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/2-primaria/matematicas/divisiones-por-una-cifra/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/2-primaria/matematicas/test-de-calculo-dos-cifras/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/2-primaria/matematicas/restas-con-prueba-con-llevada-dos-cifras/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/2-primaria/matematicas/restas-con-prueba-sin-ayuda-tres-cifras/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/2-primaria/matematicas/ubica-en-la-recta-tres-cifras/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/3-primaria/matematicas/operaciones-y-numeros-secretos/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/3-primaria/matematicas/divide-y-multiplica/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/3-primaria/matematicas/divisiones-y-su-prueba-una-cifra/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/3-primaria/matematicas/fracciones-en-la-recta-con-flechas/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/3-primaria/matematicas/test-numeros-de-tres-cifras/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/3-primaria/matematicas/problemas-tipo-test-3/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/3-primaria/matematicas/test-de-matematicas-3/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/3-primaria/matematicas/restas-con-prueba-cuatro-cifras/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/los-angulos/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/areas-y-circunferencia/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/descomposicion-de-decimales/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/diagrama-de-puntos-y-grafico-de-sectores/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/el-dinero-escaparate/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/el-dinero-la-tienda-del-cole/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/criterios-de-divisibilidad-y-diagrama-de-venn/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/factores-primos-y-divisibilidad/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/dividir-fracciones-y-numeros-mixtos/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/divisiones-y-su-prueba-dos-cifras/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/divisiones-con-decimales/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/divisiones-con-decimales-y-prueba/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/coloca-y-divide-decimales/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/ejes-de-coordenadas/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/elementos-geometricos-y-triangulos/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/numeros-enteros-el-ascensor/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/figuras-y-cuerpos-geometricos/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/fracciones-en-la-recta-mas-divisiones/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/completa-fracciones-equivalentes/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/frecuencia-media-moda-y-mediana/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/graficos-de-lineas/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/graficos-de-barras-dobles/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/media-rango-y-probabilidad/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/medidas-de-tiempo-y-volumen/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/multiplica-y-divide-decimales-en-cuadricula/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/numeros-enteros/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/el-numero-que-falta-numeros-grandes/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/operaciones-combinadas-con-parentesis/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/perimetro-y-area/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/porcentajes/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/potencias/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/potencias-y-raiz-cuadrada/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/test-de-calculo-cuatro-cifras/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/probabilidad-seguro-posible-imposible/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/problemas-de-varios-pasos/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/problemas-tipo-test-varias-operaciones/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/estima-redondeando/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/estima-redondeando-decimales/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/restas-con-prueba-cinco-cifras/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/simetria-y-giros/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/simplificar-fracciones/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/operamos-con-fracciones/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/suma-y-resta-de-decimales-en-cuadricula/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/temperaturas-y-capacidad/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/ubica-decimales-en-la-recta/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/ubica-en-la-recta-positivos-y-negativos/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/ubica-en-la-recta-enteros-y-decimales/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/unidades-de-medida/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/4-primaria/matematicas/areas-y-volumenes/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/5-primaria/matematicas/ecuaciones/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/5-primaria/matematicas/ecuaciones-con-balanza/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/5-primaria/matematicas/operaciones-combinadas-une-y-traduce/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/5-primaria/matematicas/operaciones-combinadas-averigua-los-signos/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/5-primaria/matematicas/test-de-calculo-decimales-y-fracciones/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/5-primaria/matematicas/proporcion-y-propiedad-distributiva/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/5-primaria/matematicas/crucigrama-de-operaciones/</loc></url>
+  <url><loc>https://fabricadefichas.es/fichas/5-primaria/matematicas/repaso-de-matematicas-tipo-test/</loc></url>
 </urlset>
