@@ -86,6 +86,11 @@ main{padding-block:22px 56px}
 .aviso b{font-family:'Fredoka','Nunito',sans-serif;font-weight:600;font-size:19px;display:block;margin-bottom:4px}
 .aviso a{color:#fff}
 .nota{font-size:14px;color:var(--gris)}
+/* Textos ampliados */
+.guia{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 36px;margin-top:44px;padding-top:32px;border-top:1px solid var(--linea)}
+@media (max-width:820px){.guia{grid-template-columns:1fr;gap:20px}}
+.guia h2{font-size:19px}
+.guia p{margin-top:6px}
 section.mas{margin-top:56px}
 footer{border-top:1px solid var(--linea);padding-block:26px;color:var(--gris);font-size:14px}
 footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
@@ -113,6 +118,7 @@ footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
     <div class="aviso"><b>Hecha con nuestro generador de fichas</b>Muy pronto podrás crear fichas como esta, a medida para tus alumnos, en un par de minutos. <a href="/">Saber más</a></div>
   </div>
 </div>
+<section class="guia" aria-label="Sobre esta ficha"><div><h2>Cómo es la ficha</h2><p>Tres números secretos con cuatro o cinco pistas cada uno: cuántas cifras tienen, si son pares o impares, entre qué números están y cuánto suman sus cifras.</p></div><div><h2>Cómo se resuelve</h2><p>Las pistas se usan de una en una. «Tengo dos cifras» y «soy menor que 20» dejan solo los números del 10 al 19. Con «soy impar» quedan cinco. La última pista dice cuál es.</p></div><div><h2>Un consejo</h2><p>Escribir los números posibles en un papel e ir tachando. Así no hay que tenerlos todos en la cabeza.</p></div><div><h2>Antes de hacerla</h2><p>Hay que saber qué es un número par y qué son las cifras. En 1.º va bien resolver el primero entre todos. Para inventar más, el alumno puede pensar un número y dar él las pistas.</p></div></section>
 <section class="mas" aria-labelledby="t-mas">
   <h2 id="t-mas">Más fichas de Matemáticas de 1.º</h2>
   <div class="rejilla"><a class="tarjeta" href="/fichas/1-primaria/matematicas/averigua-la-regla/"><img src="/fichas/1-primaria/matematicas/averigua-la-regla/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Averigua la regla de la serie»"><b>Averigua la regla de la serie</b><i>1.º a 3.º Primaria</i><span>¿Cuánto aumenta o disminuye cada serie?</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/cifras-ocultas-dos-cifras/"><img src="/fichas/1-primaria/matematicas/cifras-ocultas-dos-cifras/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Cifras ocultas»"><b>Cifras ocultas</b><i>1.º y 2.º Primaria</i><span>Descubre las cifras que faltan en sumas y restas.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/retos-de-logica-y-calculo/"><img src="/fichas/1-primaria/matematicas/retos-de-logica-y-calculo/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Retos de lógica y cálculo»"><b>Retos de lógica y cálculo</b><i>1.º a 3.º Primaria</i><span>Sudoku de figuras, valor de los dibujos y ¿suma o resta?</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/anterior-y-posterior-hasta-19/"><img src="/fichas/1-primaria/matematicas/anterior-y-posterior-hasta-19/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Anterior y posterior hasta el 19»"><b>Anterior y posterior hasta el 19</b><span>Escribe el número anterior y el posterior.</span></a></div>

@@ -86,6 +86,11 @@ main{padding-block:22px 56px}
 .aviso b{font-family:'Fredoka','Nunito',sans-serif;font-weight:600;font-size:19px;display:block;margin-bottom:4px}
 .aviso a{color:#fff}
 .nota{font-size:14px;color:var(--gris)}
+/* Textos ampliados */
+.guia{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 36px;margin-top:44px;padding-top:32px;border-top:1px solid var(--linea)}
+@media (max-width:820px){.guia{grid-template-columns:1fr;gap:20px}}
+.guia h2{font-size:19px}
+.guia p{margin-top:6px}
 section.mas{margin-top:56px}
 footer{border-top:1px solid var(--linea);padding-block:26px;color:var(--gris);font-size:14px}
 footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
@@ -113,6 +118,7 @@ footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
     <div class="aviso"><b>Hecha con nuestro generador de fichas</b>Muy pronto podrás crear fichas como esta, a medida para tus alumnos, en un par de minutos. <a href="/">Saber más</a></div>
   </div>
 </div>
+<section class="guia" aria-label="Sobre esta ficha"><div><h2>Cómo es la ficha</h2><p>Dos problemas de quitar, cada uno con su dibujo para colorear. En los dos se siguen los mismos pasos: subrayar la pregunta, escribir los datos, decidir qué se busca, elegir entre sumar y restar, calcular y completar la solución.</p></div><div><h2>Un ejemplo</h2><p>En el autobús del cole van 9 niños y en la primera parada se bajan 4. El alumno rellena «Había 9» y «Se bajan 4», y rodea 9 − 4 en lugar de 9 + 4.</p></div><div><h2>Antes de hacerla</h2><p>Debe leer frases cortas y restar con números hasta 12: el segundo problema es 12 − 5. Si aún le cuesta leer, un adulto puede leer el enunciado en voz alta.</p></div><div><h2>Para qué sirve</h2><p>Es útil para quien sabe restar pero ante un problema suma siempre, porque le obliga a pensar qué se pregunta antes de calcular.</p></div></section>
 <section class="mas" aria-labelledby="t-mas">
   <h2 id="t-mas">Más fichas de Matemáticas de 1.º</h2>
   <div class="rejilla"><a class="tarjeta" href="/fichas/1-primaria/matematicas/problemas-sumas-y-restas-tipo-test/"><img src="/fichas/1-primaria/matematicas/problemas-sumas-y-restas-tipo-test/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Problemas de sumas y restas tipo test»"><b>Problemas de sumas y restas tipo test</b><i>1.º y 2.º Primaria</i><span>Elige la respuesta correcta de cada problema.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/acertijos-numericos/"><img src="/fichas/1-primaria/matematicas/acertijos-numericos/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Acertijos numéricos»"><b>Acertijos numéricos</b><i>1.º a 3.º Primaria</i><span>Adivina el número secreto con las pistas.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/averigua-la-regla/"><img src="/fichas/1-primaria/matematicas/averigua-la-regla/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Averigua la regla de la serie»"><b>Averigua la regla de la serie</b><i>1.º a 3.º Primaria</i><span>¿Cuánto aumenta o disminuye cada serie?</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/cifras-ocultas-dos-cifras/"><img src="/fichas/1-primaria/matematicas/cifras-ocultas-dos-cifras/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Cifras ocultas»"><b>Cifras ocultas</b><i>1.º y 2.º Primaria</i><span>Descubre las cifras que faltan en sumas y restas.</span></a></div>

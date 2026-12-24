@@ -86,6 +86,11 @@ main{padding-block:22px 56px}
 .aviso b{font-family:'Fredoka','Nunito',sans-serif;font-weight:600;font-size:19px;display:block;margin-bottom:4px}
 .aviso a{color:#fff}
 .nota{font-size:14px;color:var(--gris)}
+/* Textos ampliados */
+.guia{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 36px;margin-top:44px;padding-top:32px;border-top:1px solid var(--linea)}
+@media (max-width:820px){.guia{grid-template-columns:1fr;gap:20px}}
+.guia h2{font-size:19px}
+.guia p{margin-top:6px}
 section.mas{margin-top:56px}
 footer{border-top:1px solid var(--linea);padding-block:26px;color:var(--gris);font-size:14px}
 footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
@@ -113,6 +118,7 @@ footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
     <div class="aviso"><b>Hecha con nuestro generador de fichas</b>Muy pronto podrás crear fichas como esta, a medida para tus alumnos, en un par de minutos. <a href="/">Saber más</a></div>
   </div>
 </div>
+<section class="guia" aria-label="Sobre esta ficha"><div><h2>Cómo es la ficha</h2><p>Doce sumas y restas en vertical a las que les falta alguna cifra: a veces arriba, a veces en medio y a veces en el resultado.</p></div><div><h2>Un ejemplo</h2><p>3 + … = 5: falta un 2. Más difícil es … − 5 = 4, donde hay que pensar qué número había al principio: el 9.</p></div><div><h2>Una pista</h2><p>Cuando falta el primer número de una resta, se suman los otros dos.</p></div><div><h2>En qué fijarse</h2><p>Hay que mirar bien dónde está el hueco, porque cambia la forma de pensarlo. Al terminar, se copia la cuenta completa y se comprueba. Antes va bien «<a href="/fichas/1-primaria/matematicas/que-numero-falta-suma-una-cifra/">¿Qué número falta? Suma de una cifra</a>».</p></div></section>
 <section class="mas" aria-labelledby="t-mas">
   <h2 id="t-mas">Más fichas de Matemáticas de 1.º</h2>
   <div class="rejilla"><a class="tarjeta" href="/fichas/1-primaria/matematicas/retos-de-logica-y-calculo/"><img src="/fichas/1-primaria/matematicas/retos-de-logica-y-calculo/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Retos de lógica y cálculo»"><b>Retos de lógica y cálculo</b><i>1.º a 3.º Primaria</i><span>Sudoku de figuras, valor de los dibujos y ¿suma o resta?</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/acertijos-numericos/"><img src="/fichas/1-primaria/matematicas/acertijos-numericos/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Acertijos numéricos»"><b>Acertijos numéricos</b><i>1.º a 3.º Primaria</i><span>Adivina el número secreto con las pistas.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/averigua-la-regla/"><img src="/fichas/1-primaria/matematicas/averigua-la-regla/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Averigua la regla de la serie»"><b>Averigua la regla de la serie</b><i>1.º a 3.º Primaria</i><span>¿Cuánto aumenta o disminuye cada serie?</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/anterior-y-posterior-hasta-19/"><img src="/fichas/1-primaria/matematicas/anterior-y-posterior-hasta-19/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Anterior y posterior hasta el 19»"><b>Anterior y posterior hasta el 19</b><span>Escribe el número anterior y el posterior.</span></a></div>

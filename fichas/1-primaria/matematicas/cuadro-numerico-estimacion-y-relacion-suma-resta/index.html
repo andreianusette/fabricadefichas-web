@@ -86,6 +86,11 @@ main{padding-block:22px 56px}
 .aviso b{font-family:'Fredoka','Nunito',sans-serif;font-weight:600;font-size:19px;display:block;margin-bottom:4px}
 .aviso a{color:#fff}
 .nota{font-size:14px;color:var(--gris)}
+/* Textos ampliados */
+.guia{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 36px;margin-top:44px;padding-top:32px;border-top:1px solid var(--linea)}
+@media (max-width:820px){.guia{grid-template-columns:1fr;gap:20px}}
+.guia h2{font-size:19px}
+.guia p{margin-top:6px}
 section.mas{margin-top:56px}
 footer{border-top:1px solid var(--linea);padding-block:26px;color:var(--gris);font-size:14px}
 footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
@@ -113,6 +118,7 @@ footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
     <div class="aviso"><b>Hecha con nuestro generador de fichas</b>Muy pronto podrás crear fichas como esta, a medida para tus alumnos, en un par de minutos. <a href="/">Saber más</a></div>
   </div>
 </div>
+<section class="guia" aria-label="Sobre esta ficha"><div><h2>Cómo es la ficha</h2><p>Tres actividades distintas: calcular diez operaciones y marcar sus resultados en el cuadro, rodear sin hacer la cuenta las que dan menos de 40 y escribir las dos restas que salen de una suma.</p></div><div><h2>Un ejemplo</h2><p>34 + 10 = 44: en el cuadro es bajar una fila. 52 − 1 = 51 es moverse una casilla a la izquierda.</p></div><div><h2>Estimar no es adivinar</h2><p>En 19 + 19 basta con pensar «casi 20 y casi 20, casi 40». Si el alumno empieza a hacer la cuenta, conviene recordarle el enunciado.</p></div><div><h2>La última parte</h2><p>De 13 + 4 = 17 salen 17 − 4 = 13 y 17 − 13 = 4. Es lo mismo que se usa para comprobar una resta en «<a href="/fichas/1-primaria/matematicas/restas-con-prueba-dos-cifras/">Restas con prueba</a>».</p></div></section>
 <section class="mas" aria-labelledby="t-mas">
   <h2 id="t-mas">Más fichas de Matemáticas de 1.º</h2>
   <div class="rejilla"><a class="tarjeta" href="/fichas/1-primaria/matematicas/restas-con-prueba-sin-ayuda/"><img src="/fichas/1-primaria/matematicas/restas-con-prueba-sin-ayuda/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Restas con prueba sin ayuda»"><b>Restas con prueba sin ayuda</b><i>1.º y 2.º Primaria</i><span>Restas de dos cifras sin llevada con su prueba.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/une-el-dibujo-con-su-suma/"><img src="/fichas/1-primaria/matematicas/une-el-dibujo-con-su-suma/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Une el dibujo con su suma»"><b>Une el dibujo con su suma</b><span>Une cada pareja de dibujos con su suma.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/cuenta-y-suma/"><img src="/fichas/1-primaria/matematicas/cuenta-y-suma/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Cuenta y suma»"><b>Cuenta y suma</b><span>Cuenta los dibujos y escribe la suma.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/suma-repetida-y-multiplicacion/"><img src="/fichas/1-primaria/matematicas/suma-repetida-y-multiplicacion/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Suma repetida y multiplicación»"><b>Suma repetida y multiplicación</b><i>1.º y 2.º Primaria</i><span>Escribe cada grupo como suma y como multiplicación.</span></a></div>

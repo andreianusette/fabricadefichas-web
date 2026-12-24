@@ -86,6 +86,11 @@ main{padding-block:22px 56px}
 .aviso b{font-family:'Fredoka','Nunito',sans-serif;font-weight:600;font-size:19px;display:block;margin-bottom:4px}
 .aviso a{color:#fff}
 .nota{font-size:14px;color:var(--gris)}
+/* Textos ampliados */
+.guia{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 36px;margin-top:44px;padding-top:32px;border-top:1px solid var(--linea)}
+@media (max-width:820px){.guia{grid-template-columns:1fr;gap:20px}}
+.guia h2{font-size:19px}
+.guia p{margin-top:6px}
 section.mas{margin-top:56px}
 footer{border-top:1px solid var(--linea);padding-block:26px;color:var(--gris);font-size:14px}
 footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
@@ -113,6 +118,7 @@ footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
     <div class="aviso"><b>Hecha con nuestro generador de fichas</b>Muy pronto podrás crear fichas como esta, a medida para tus alumnos, en un par de minutos. <a href="/">Saber más</a></div>
   </div>
 </div>
+<section class="guia" aria-label="Sobre esta ficha"><div><h2>Cómo es la ficha</h2><p>Arriba está la tabla del 0 al 99 con casillas vacías para completar. Abajo se une cada número con su nombre, con sus decenas y unidades y con su suma.</p></div><div><h2>Un ejemplo</h2><p>El 48 va con «cuarenta y ocho», con 4 D y 8 U y con 40 + 8.</p></div><div><h2>Un consejo para la tabla</h2><p>Antes de escribir, se puede jugar a buscar qué se repite: en cada fila cambia la última cifra y en cada columna cambia la primera. Así se rellena sin contar de uno en uno.</p></div><div><h2>Un consejo para las flechas</h2><p>Son cuatro columnas y las líneas se cruzan. Usar un color distinto para cada número ayuda a no perderse.</p></div></section>
 <section class="mas" aria-labelledby="t-mas">
   <h2 id="t-mas">Más fichas de Matemáticas de 1.º</h2>
   <div class="rejilla"><a class="tarjeta" href="/fichas/1-primaria/matematicas/completa-la-serie/"><img src="/fichas/1-primaria/matematicas/completa-la-serie/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Completa la serie»"><b>Completa la serie</b><i>1.º y 2.º Primaria</i><span>Series de +1, +2, −1, +5, +3 y +4 para completar.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/numeros-en-letras-hasta-99/"><img src="/fichas/1-primaria/matematicas/numeros-en-letras-hasta-99/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Números en letras hasta el 99»"><b>Números en letras hasta el 99</b><i>1.º y 2.º Primaria</i><span>Repasa el nombre de cada número.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/agrupa-de-10-en-10/"><img src="/fichas/1-primaria/matematicas/agrupa-de-10-en-10/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Agrupa de 10 en 10»"><b>Agrupa de 10 en 10</b><span>Rodea grupos de 10 y escribe grupos, sueltas y total.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/la-decena/"><img src="/fichas/1-primaria/matematicas/la-decena/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «La decena»"><b>La decena</b><span>Rodea grupos de 10 y completa decenas, unidades y total.</span></a></div>

@@ -86,6 +86,11 @@ main{padding-block:22px 56px}
 .aviso b{font-family:'Fredoka','Nunito',sans-serif;font-weight:600;font-size:19px;display:block;margin-bottom:4px}
 .aviso a{color:#fff}
 .nota{font-size:14px;color:var(--gris)}
+/* Textos ampliados */
+.guia{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 36px;margin-top:44px;padding-top:32px;border-top:1px solid var(--linea)}
+@media (max-width:820px){.guia{grid-template-columns:1fr;gap:20px}}
+.guia h2{font-size:19px}
+.guia p{margin-top:6px}
 section.mas{margin-top:56px}
 footer{border-top:1px solid var(--linea);padding-block:26px;color:var(--gris);font-size:14px}
 footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
@@ -113,6 +118,7 @@ footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
     <div class="aviso"><b>Hecha con nuestro generador de fichas</b>Muy pronto podrás crear fichas como esta, a medida para tus alumnos, en un par de minutos. <a href="/">Saber más</a></div>
   </div>
 </div>
+<section class="guia" aria-label="Sobre esta ficha"><div><h2>Cómo es la ficha</h2><p>Cinco recuadros con puntos repartidos sin orden. El alumno rodea grupos de diez y apunta cuántos grupos salen, cuántos puntos quedan sueltos y el total.</p></div><div><h2>Para qué sirve</h2><p>Es la idea de decena vista por primera vez: contar muchas cosas es más fácil si se hacen montones de diez.</p></div><div><h2>Un consejo</h2><p>Los puntos no están en filas, así que es fácil contar uno dos veces. Va bien hacer una marca en cada punto y cerrar el grupo al llegar a diez. Si no sale a la primera, mejor usar lápiz que rotulador.</p></div><div><h2>¿Cuál elijo?</h2><p>En «<a href="/fichas/1-primaria/matematicas/la-decena/">La decena</a>» los dibujos están colocados en filas y es más sencilla. Esta pide más orden.</p></div></section>
 <section class="mas" aria-labelledby="t-mas">
   <h2 id="t-mas">Más fichas de Matemáticas de 1.º</h2>
   <div class="rejilla"><a class="tarjeta" href="/fichas/1-primaria/matematicas/la-decena/"><img src="/fichas/1-primaria/matematicas/la-decena/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «La decena»"><b>La decena</b><span>Rodea grupos de 10 y completa decenas, unidades y total.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/cuadro-numerico/"><img src="/fichas/1-primaria/matematicas/cuadro-numerico/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Cuadro numérico»"><b>Cuadro numérico</b><span>Colorea en el cuadro, descubre los números escondidos y ordena.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/numeros-y-operaciones/"><img src="/fichas/1-primaria/matematicas/numeros-y-operaciones/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Números y operaciones»"><b>Números y operaciones</b><span>Repasa números, completa su familia y busca sumas escondidas.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/numeros-hasta-29-y-calculo/"><img src="/fichas/1-primaria/matematicas/numeros-hasta-29-y-calculo/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Números hasta el 29 y cálculo»"><b>Números hasta el 29 y cálculo</b><span>Completa la tabla, colorea según el resultado y el número del día.</span></a></div>

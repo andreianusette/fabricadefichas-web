@@ -86,6 +86,11 @@ main{padding-block:22px 56px}
 .aviso b{font-family:'Fredoka','Nunito',sans-serif;font-weight:600;font-size:19px;display:block;margin-bottom:4px}
 .aviso a{color:#fff}
 .nota{font-size:14px;color:var(--gris)}
+/* Textos ampliados */
+.guia{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 36px;margin-top:44px;padding-top:32px;border-top:1px solid var(--linea)}
+@media (max-width:820px){.guia{grid-template-columns:1fr;gap:20px}}
+.guia h2{font-size:19px}
+.guia p{margin-top:6px}
 section.mas{margin-top:56px}
 footer{border-top:1px solid var(--linea);padding-block:26px;color:var(--gris);font-size:14px}
 footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
@@ -113,6 +118,7 @@ footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
     <div class="aviso"><b>Hecha con nuestro generador de fichas</b>Muy pronto podrás crear fichas como esta, a medida para tus alumnos, en un par de minutos. <a href="/">Saber más</a></div>
   </div>
 </div>
+<section class="guia" aria-label="Sobre esta ficha"><div><h2>Cómo es la ficha</h2><p>Veinte cuentas en vertical con números de dos cifras. Hay una fila de sumas, otra de restas y así hasta el final, todas sin llevada.</p></div><div><h2>Un ejemplo</h2><p>23 + 14 = 37 y, justo debajo, 48 − 25 = 23.</p></div><div><h2>En qué fijarse</h2><p>Al cambiar de fila cambia el signo, y ahí se cometen casi todos los errores. Rodear el signo antes de calcular es una costumbre sencilla que funciona.</p></div><div><h2>¿Está preparado para esta ficha?</h2><p>Si aún duda con cada operación por separado, es mejor practicar antes con «<a href="/fichas/1-primaria/matematicas/sumas-sin-llevada/">Sumas sin llevada</a>» y «<a href="/fichas/1-primaria/matematicas/coloca-y-resta-sin-llevada/">Coloca y resta sin llevada</a>».</p></div></section>
 <section class="mas" aria-labelledby="t-mas">
   <h2 id="t-mas">Más fichas de Matemáticas de 1.º</h2>
   <div class="rejilla"><a class="tarjeta" href="/fichas/1-primaria/matematicas/coloca-y-suma-sin-llevada/"><img src="/fichas/1-primaria/matematicas/coloca-y-suma-sin-llevada/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Coloca y suma sin llevada»"><b>Coloca y suma sin llevada</b><i>1.º y 2.º Primaria</i><span>Dieciocho sumas de dos cifras para colocar y resolver.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/coloca-y-suma-con-llevada/"><img src="/fichas/1-primaria/matematicas/coloca-y-suma-con-llevada/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Coloca y suma con llevada»"><b>Coloca y suma con llevada</b><i>1.º y 2.º Primaria</i><span>Dieciocho sumas de dos cifras con llevada.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/coloca-y-resta-sin-llevada/"><img src="/fichas/1-primaria/matematicas/coloca-y-resta-sin-llevada/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Coloca y resta sin llevada»"><b>Coloca y resta sin llevada</b><i>1.º y 2.º Primaria</i><span>Veinte restas de dos cifras para colocar y resolver.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/que-numero-falta-suma/"><img src="/fichas/1-primaria/matematicas/que-numero-falta-suma/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «¿Qué número falta? Suma»"><b>¿Qué número falta? Suma</b><i>1.º y 2.º Primaria</i><span>Completa el sumando que falta.</span></a></div>

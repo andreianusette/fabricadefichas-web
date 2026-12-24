@@ -86,6 +86,11 @@ main{padding-block:22px 56px}
 .aviso b{font-family:'Fredoka','Nunito',sans-serif;font-weight:600;font-size:19px;display:block;margin-bottom:4px}
 .aviso a{color:#fff}
 .nota{font-size:14px;color:var(--gris)}
+/* Textos ampliados */
+.guia{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 36px;margin-top:44px;padding-top:32px;border-top:1px solid var(--linea)}
+@media (max-width:820px){.guia{grid-template-columns:1fr;gap:20px}}
+.guia h2{font-size:19px}
+.guia p{margin-top:6px}
 section.mas{margin-top:56px}
 footer{border-top:1px solid var(--linea);padding-block:26px;color:var(--gris);font-size:14px}
 footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
@@ -113,6 +118,7 @@ footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
     <div class="aviso"><b>Hecha con nuestro generador de fichas</b>Muy pronto podrás crear fichas como esta, a medida para tus alumnos, en un par de minutos. <a href="/">Saber más</a></div>
   </div>
 </div>
+<section class="guia" aria-label="Sobre esta ficha"><div><h2>Cómo es la ficha</h2><p>Contar los lados y los vértices de cuatro figuras, seguir unas flechas en una cuadrícula y completar frases con izquierda, derecha, encima y debajo.</p></div><div><h2>Un ejemplo</h2><p>El triángulo tiene 3 lados y 3 vértices. El cuadrado y el rectángulo tienen 4 de cada.</p></div><div><h2>Lo que se descubre</h2><p>En las cuatro figuras hay tantos lados como vértices. Se le puede preguntar si cree que pasará siempre.</p></div><div><h2>Para el camino</h2><p>Cada orden dice cuántas casillas avanzar y hacia dónde. Se cuenta a partir de la casilla siguiente, no de la que tiene el punto. Con ejercicios parecidos está «<a href="/fichas/1-primaria/matematicas/orientacion-en-el-espacio/">Orientación en el espacio</a>».</p></div></section>
 <section class="mas" aria-labelledby="t-mas">
   <h2 id="t-mas">Más fichas de Matemáticas de 1.º</h2>
   <div class="rejilla"><a class="tarjeta" href="/fichas/1-primaria/matematicas/orientacion-en-el-espacio/"><img src="/fichas/1-primaria/matematicas/orientacion-en-el-espacio/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Orientación en el espacio»"><b>Orientación en el espacio</b><i>1.º y 2.º Primaria</i><span>¿Dónde está cada uno?, sigue el camino y nombra figuras.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/contar-sumar-y-restar/"><img src="/fichas/1-primaria/matematicas/contar-sumar-y-restar/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Contar, sumar y restar»"><b>Contar, sumar y restar</b><span>Cuenta en la escena, completa la tabla y preguntas tipo test.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/contar-tablas-y-graficos/"><img src="/fichas/1-primaria/matematicas/contar-tablas-y-graficos/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Contar, tablas y gráficos»"><b>Contar, tablas y gráficos</b><i>1.º y 2.º Primaria</i><span>Cuenta animales, colorea el gráfico y contesta.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/grafico-de-barras/"><img src="/fichas/1-primaria/matematicas/grafico-de-barras/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Gráfico de barras»"><b>Gráfico de barras</b><i>1.º a 3.º Primaria</i><span>Interpreta el gráfico de la fruta favorita.</span></a></div>

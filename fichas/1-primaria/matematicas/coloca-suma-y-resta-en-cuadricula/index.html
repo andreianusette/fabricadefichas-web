@@ -86,6 +86,11 @@ main{padding-block:22px 56px}
 .aviso b{font-family:'Fredoka','Nunito',sans-serif;font-weight:600;font-size:19px;display:block;margin-bottom:4px}
 .aviso a{color:#fff}
 .nota{font-size:14px;color:var(--gris)}
+/* Textos ampliados */
+.guia{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 36px;margin-top:44px;padding-top:32px;border-top:1px solid var(--linea)}
+@media (max-width:820px){.guia{grid-template-columns:1fr;gap:20px}}
+.guia h2{font-size:19px}
+.guia p{margin-top:6px}
 section.mas{margin-top:56px}
 footer{border-top:1px solid var(--linea);padding-block:26px;color:var(--gris);font-size:14px}
 footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
@@ -113,6 +118,7 @@ footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
     <div class="aviso"><b>Hecha con nuestro generador de fichas</b>Muy pronto podrás crear fichas como esta, a medida para tus alumnos, en un par de minutos. <a href="/">Saber más</a></div>
   </div>
 </div>
+<section class="guia" aria-label="Sobre esta ficha"><div><h2>Cómo es la ficha</h2><p>Dieciséis operaciones en horizontal, sumas y restas mezcladas, cada una con su trozo de papel cuadriculado para colocarla y resolverla.</p></div><div><h2>Un ejemplo</h2><p>En 12 + 5, el 5 va debajo del 2, no debajo del 1. El resultado es 17.</p></div><div><h2>Las más delicadas</h2><p>Las que mezclan números de dos cifras y de una, como 18 − 6, 31 + 8 o 25 − 4. Ahí es donde se ve si el alumno entiende por qué se colocan las unidades debajo de las unidades.</p></div><div><h2>Un paso hacia el cuaderno</h2><p>No hay casillas con D y U, así que se parece mucho a copiar cuentas en su libreta. Si le cuesta, puede volver a «<a href="/fichas/1-primaria/matematicas/coloca-y-suma-sin-llevada/">Coloca y suma sin llevada</a>».</p></div></section>
 <section class="mas" aria-labelledby="t-mas">
   <h2 id="t-mas">Más fichas de Matemáticas de 1.º</h2>
   <div class="rejilla"><a class="tarjeta" href="/fichas/1-primaria/matematicas/sumas-y-restas-hasta-50/"><img src="/fichas/1-primaria/matematicas/sumas-y-restas-hasta-50/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Sumas y restas hasta 50»"><b>Sumas y restas hasta 50</b><i>1.º y 2.º Primaria</i><span>Rodea dos números que suman 10, coloca y suma, coloca y resta.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/cuadros-de-sumas-y-restas/"><img src="/fichas/1-primaria/matematicas/cuadros-de-sumas-y-restas/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Cuadros de sumas y restas»"><b>Cuadros de sumas y restas</b><span>Completa la tabla de sumar y la de restar.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/restas-con-prueba-dos-cifras/"><img src="/fichas/1-primaria/matematicas/restas-con-prueba-dos-cifras/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Restas con prueba»"><b>Restas con prueba</b><i>1.º y 2.º Primaria</i><span>Haz la resta y comprueba con una suma.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/restas-con-prueba-dos-cifras-2/"><img src="/fichas/1-primaria/matematicas/restas-con-prueba-dos-cifras-2/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Restas con prueba (2)»"><b>Restas con prueba (2)</b><i>1.º y 2.º Primaria</i><span>Otra tanda de restas con su prueba.</span></a></div>

@@ -86,6 +86,11 @@ main{padding-block:22px 56px}
 .aviso b{font-family:'Fredoka','Nunito',sans-serif;font-weight:600;font-size:19px;display:block;margin-bottom:4px}
 .aviso a{color:#fff}
 .nota{font-size:14px;color:var(--gris)}
+/* Textos ampliados */
+.guia{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 36px;margin-top:44px;padding-top:32px;border-top:1px solid var(--linea)}
+@media (max-width:820px){.guia{grid-template-columns:1fr;gap:20px}}
+.guia h2{font-size:19px}
+.guia p{margin-top:6px}
 section.mas{margin-top:56px}
 footer{border-top:1px solid var(--linea);padding-block:26px;color:var(--gris);font-size:14px}
 footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
@@ -113,6 +118,7 @@ footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
     <div class="aviso"><b>Hecha con nuestro generador de fichas</b>Muy pronto podrás crear fichas como esta, a medida para tus alumnos, en un par de minutos. <a href="/">Saber más</a></div>
   </div>
 </div>
+<section class="guia" aria-label="Sobre esta ficha"><div><h2>Cómo es la ficha</h2><p>Treinta restas en vertical con números de una cifra. Hay medusas y peces para colorear entre las cuentas.</p></div><div><h2>Un ejemplo</h2><p>9 − 4 = 5. Se puede hacer con los dedos, contando hacia atrás desde el 9 o pensando qué hay que sumarle a 4 para llegar a 9.</p></div><div><h2>En qué fijarse</h2><p>Varias se repiten al final, como 9 − 5 o 7 − 3. Si las primeras veces las contó y al final las recuerda, es buena señal.</p></div><div><h2>Antes de esta</h2><p>Si todavía necesita ver lo que se quita, es mejor empezar por «<a href="/fichas/1-primaria/matematicas/cuenta-y-resta/">Cuenta y resta</a>» o por «<a href="/fichas/1-primaria/matematicas/resta-con-barritas/">Resta con barritas</a>».</p></div></section>
 <section class="mas" aria-labelledby="t-mas">
   <h2 id="t-mas">Más fichas de Matemáticas de 1.º</h2>
   <div class="rejilla"><a class="tarjeta" href="/fichas/1-primaria/matematicas/sumas-en-la-recta-con-ayuda/"><img src="/fichas/1-primaria/matematicas/sumas-en-la-recta-con-ayuda/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Sumas en la recta numérica con ayuda»"><b>Sumas en la recta numérica con ayuda</b><span>Sigue los saltos dibujados en la recta y escribe el resultado.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/restas-en-la-recta-con-ayuda/"><img src="/fichas/1-primaria/matematicas/restas-en-la-recta-con-ayuda/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Restas en la recta numérica con ayuda»"><b>Restas en la recta numérica con ayuda</b><span>Sigue los saltos hacia atrás y escribe el resultado.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/suma-y-resta-con-barritas/"><img src="/fichas/1-primaria/matematicas/suma-y-resta-con-barritas/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Suma y resta con barritas»"><b>Suma y resta con barritas</b><span>Suma y resta decenas y unidades con barritas y cubitos.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/coloca-suma-y-resta-en-cuadricula/"><img src="/fichas/1-primaria/matematicas/coloca-suma-y-resta-en-cuadricula/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Coloca, suma y resta en cuadrícula»"><b>Coloca, suma y resta en cuadrícula</b><span>Copia en la cuadrícula y resuelve sin llevada.</span></a></div>

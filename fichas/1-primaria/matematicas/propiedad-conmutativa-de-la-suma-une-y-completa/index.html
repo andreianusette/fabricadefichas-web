@@ -86,6 +86,11 @@ main{padding-block:22px 56px}
 .aviso b{font-family:'Fredoka','Nunito',sans-serif;font-weight:600;font-size:19px;display:block;margin-bottom:4px}
 .aviso a{color:#fff}
 .nota{font-size:14px;color:var(--gris)}
+/* Textos ampliados */
+.guia{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 36px;margin-top:44px;padding-top:32px;border-top:1px solid var(--linea)}
+@media (max-width:820px){.guia{grid-template-columns:1fr;gap:20px}}
+.guia h2{font-size:19px}
+.guia p{margin-top:6px}
 section.mas{margin-top:56px}
 footer{border-top:1px solid var(--linea);padding-block:26px;color:var(--gris);font-size:14px}
 footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
@@ -113,6 +118,7 @@ footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
     <div class="aviso"><b>Hecha con nuestro generador de fichas</b>Muy pronto podrás crear fichas como esta, a medida para tus alumnos, en un par de minutos. <a href="/">Saber más</a></div>
   </div>
 </div>
+<section class="guia" aria-label="Sobre esta ficha"><div><h2>Cómo es la ficha</h2><p>Se une cada suma con la que tiene los mismos números al revés, y en medio hay cuatro para completar. Vale para 1.º, 2.º y 3.º porque mezcla números de una y de dos cifras.</p></div><div><h2>Un ejemplo</h2><p>3 + 5 se une con 5 + 3. Con números mayores, 14 + 26 va con 26 + 14.</p></div><div><h2>Lo importante</h2><p>No hace falta calcular para unir. Si el alumno se pone a sumar, se le puede preguntar: «¿Puedes saberlo sin hacer la cuenta?».</p></div><div><h2>En qué fijarse</h2><p>Hay sumas que se parecen mucho, como 40 + 49 y 40 + 50. Conviene mirar los dos números, no solo el primero.</p></div></section>
 <section class="mas" aria-labelledby="t-mas">
   <h2 id="t-mas">Más fichas de Matemáticas de 1.º</h2>
   <div class="rejilla"><a class="tarjeta" href="/fichas/1-primaria/matematicas/sumas-de-una-cifra-sin-llevada/"><img src="/fichas/1-primaria/matematicas/sumas-de-una-cifra-sin-llevada/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Sumas de una cifra sin llevada»"><b>Sumas de una cifra sin llevada</b><span>Treinta sumas de una cifra que no pasan de 10.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/sumas-de-una-cifra-sin-llevada-2/"><img src="/fichas/1-primaria/matematicas/sumas-de-una-cifra-sin-llevada-2/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Sumas de una cifra sin llevada (2)»"><b>Sumas de una cifra sin llevada (2)</b><span>Otra tanda de sumas de una cifra hasta 10.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/sumas-de-una-cifra-hasta-18/"><img src="/fichas/1-primaria/matematicas/sumas-de-una-cifra-hasta-18/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Sumas de una cifra hasta 18»"><b>Sumas de una cifra hasta 18</b><span>Sumas de una cifra que pasan de 10.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/sumas-de-tres-sumandos-una-cifra/"><img src="/fichas/1-primaria/matematicas/sumas-de-tres-sumandos-una-cifra/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Sumas de tres sumandos de una cifra»"><b>Sumas de tres sumandos de una cifra</b><span>Suma tres números de una cifra.</span></a></div>

@@ -86,6 +86,11 @@ main{padding-block:22px 56px}
 .aviso b{font-family:'Fredoka','Nunito',sans-serif;font-weight:600;font-size:19px;display:block;margin-bottom:4px}
 .aviso a{color:#fff}
 .nota{font-size:14px;color:var(--gris)}
+/* Textos ampliados */
+.guia{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 36px;margin-top:44px;padding-top:32px;border-top:1px solid var(--linea)}
+@media (max-width:820px){.guia{grid-template-columns:1fr;gap:20px}}
+.guia h2{font-size:19px}
+.guia p{margin-top:6px}
 section.mas{margin-top:56px}
 footer{border-top:1px solid var(--linea);padding-block:26px;color:var(--gris);font-size:14px}
 footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
@@ -113,6 +118,7 @@ footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
     <div class="aviso"><b>Hecha con nuestro generador de fichas</b>Muy pronto podrás crear fichas como esta, a medida para tus alumnos, en un par de minutos. <a href="/">Saber más</a></div>
   </div>
 </div>
+<section class="guia" aria-label="Sobre esta ficha"><div><h2>Cómo es la ficha</h2><p>Se mira una cuadrícula con seis dibujos y se completan frases con izquierda, derecha, encima y debajo. Luego hay un camino de flechas y cuatro figuras para escribir su nombre.</p></div><div><h2>Un ejemplo</h2><p>El pan está debajo de la sandía. Y la sandía está a la izquierda del huevo.</p></div><div><h2>Si duda entre izquierda y derecha</h2><p>Puede marcar una de sus manos con una pegatina o recordar con cuál escribe.</p></div><div><h2>En qué fijarse</h2><p>Importa el orden de la frase: «el pan está debajo de la sandía» no dice lo mismo que «la sandía está debajo del pan». Las figuras del final son el triángulo, el cuadrado, el círculo y el rectángulo.</p></div></section>
 <section class="mas" aria-labelledby="t-mas">
   <h2 id="t-mas">Más fichas de Matemáticas de 1.º</h2>
   <div class="rejilla"><a class="tarjeta" href="/fichas/1-primaria/matematicas/figuras-geometricas-y-posicion/"><img src="/fichas/1-primaria/matematicas/figuras-geometricas-y-posicion/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Figuras geométricas y posición en el espacio»"><b>Figuras geométricas y posición en el espacio</b><i>1.º a 3.º Primaria</i><span>Lados y vértices, sigue el camino y ¿dónde está cada uno?</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/contar-sumar-y-restar/"><img src="/fichas/1-primaria/matematicas/contar-sumar-y-restar/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Contar, sumar y restar»"><b>Contar, sumar y restar</b><span>Cuenta en la escena, completa la tabla y preguntas tipo test.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/contar-tablas-y-graficos/"><img src="/fichas/1-primaria/matematicas/contar-tablas-y-graficos/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Contar, tablas y gráficos»"><b>Contar, tablas y gráficos</b><i>1.º y 2.º Primaria</i><span>Cuenta animales, colorea el gráfico y contesta.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/grafico-de-barras/"><img src="/fichas/1-primaria/matematicas/grafico-de-barras/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Gráfico de barras»"><b>Gráfico de barras</b><i>1.º a 3.º Primaria</i><span>Interpreta el gráfico de la fruta favorita.</span></a></div>

@@ -86,6 +86,11 @@ main{padding-block:22px 56px}
 .aviso b{font-family:'Fredoka','Nunito',sans-serif;font-weight:600;font-size:19px;display:block;margin-bottom:4px}
 .aviso a{color:#fff}
 .nota{font-size:14px;color:var(--gris)}
+/* Textos ampliados */
+.guia{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 36px;margin-top:44px;padding-top:32px;border-top:1px solid var(--linea)}
+@media (max-width:820px){.guia{grid-template-columns:1fr;gap:20px}}
+.guia h2{font-size:19px}
+.guia p{margin-top:6px}
 section.mas{margin-top:56px}
 footer{border-top:1px solid var(--linea);padding-block:26px;color:var(--gris);font-size:14px}
 footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
@@ -113,6 +118,7 @@ footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
     <div class="aviso"><b>Hecha con nuestro generador de fichas</b>Muy pronto podrás crear fichas como esta, a medida para tus alumnos, en un par de minutos. <a href="/">Saber más</a></div>
   </div>
 </div>
+<section class="guia" aria-label="Sobre esta ficha"><div><h2>Cómo es la ficha</h2><p>Tres sumas y tres restas de dos cifras, dibujadas con barras de diez y cubitos. Primero se calculan las decenas, luego las unidades y al final el total.</p></div><div><h2>Un ejemplo</h2><p>En 12 + 23 hay 1 + 2 = 3 decenas y 2 + 3 = 5 unidades. El total es 35.</p></div><div><h2>Para qué sirve</h2><p>Para entender qué se está haciendo antes de pasar a la cuenta en vertical. Separar las decenas y las unidades es justo lo que después hará en columnas.</p></div><div><h2>En las restas</h2><p>En 48 − 25 están dibujados los dos números. Se puede pedir que tache en el primero lo que se quita, y así comprobar el resultado.</p></div></section>
 <section class="mas" aria-labelledby="t-mas">
   <h2 id="t-mas">Más fichas de Matemáticas de 1.º</h2>
   <div class="rejilla"><a class="tarjeta" href="/fichas/1-primaria/matematicas/coloca-suma-y-resta-en-cuadricula/"><img src="/fichas/1-primaria/matematicas/coloca-suma-y-resta-en-cuadricula/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Coloca, suma y resta en cuadrícula»"><b>Coloca, suma y resta en cuadrícula</b><span>Copia en la cuadrícula y resuelve sin llevada.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/sumas-y-restas-hasta-50/"><img src="/fichas/1-primaria/matematicas/sumas-y-restas-hasta-50/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Sumas y restas hasta 50»"><b>Sumas y restas hasta 50</b><i>1.º y 2.º Primaria</i><span>Rodea dos números que suman 10, coloca y suma, coloca y resta.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/cuadros-de-sumas-y-restas/"><img src="/fichas/1-primaria/matematicas/cuadros-de-sumas-y-restas/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Cuadros de sumas y restas»"><b>Cuadros de sumas y restas</b><span>Completa la tabla de sumar y la de restar.</span></a><a class="tarjeta" href="/fichas/1-primaria/matematicas/restas-con-prueba-dos-cifras/"><img src="/fichas/1-primaria/matematicas/restas-con-prueba-dos-cifras/mini.jpg" width="400" height="566" loading="lazy" alt="Vista de la ficha «Restas con prueba»"><b>Restas con prueba</b><i>1.º y 2.º Primaria</i><span>Haz la resta y comprueba con una suma.</span></a></div>
