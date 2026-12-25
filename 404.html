@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Página de error: GitHub Pages la muestra sola cuando una dirección no existe. Se ve desde cualquier carpeta,
+     así que todas las direcciones empiezan por «/». Hecha a mano: construir.py no la toca. No va en el sitemap. -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Esta ficha ya no está aquí | Fábrica de fichas</title>
+<meta name="robots" content="noindex">
+<script defer src="/estadisticas.js"></script>
+<script defer src="/contacto.js"></script>
+<style>
+@font-face{font-family:'Fredoka';font-weight:600;font-display:swap;src:url(/fuentes/fredoka-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Nunito';font-weight:400;font-display:swap;src:url(/fuentes/nunito-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Nunito';font-weight:700;font-display:swap;src:url(/fuentes/nunito-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Playwrite ES';font-weight:400;font-display:swap;src:url(/fuentes/playwrite-es-latin-400-normal.woff2) format('woff2')}
+:root{--papel:#fbf9f4;--hoja:#fff;--tinta:#1d2330;--gris:#5b6272;--linea:#e4ded1;--azul:#2f6fd0;--azul-suave:#e8f0fc;--rojo:#e23d4b;--amarillo:#ffd24d;--amarillo-osc:#f0b400;--sombra:0 10px 30px rgba(29,35,48,.12)}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--papel:#161a22;--hoja:#1e2430;--tinta:#eef0f4;--gris:#a9b0bd;--linea:#323a48;--azul:#7fb0ff;--azul-suave:#1f2b40;--rojo:#ff7a85;--sombra:0 10px 30px rgba(0,0,0,.45)}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--papel);color:var(--tinta);font:17px/1.6 'Nunito',system-ui,sans-serif}
+a{color:var(--azul)}
+h1,h2,h3{font-family:'Fredoka','Nunito',sans-serif;font-weight:600;line-height:1.2;text-wrap:balance;margin:0}
+h1{font-size:clamp(28px,4.4vw,42px)} h2{font-size:clamp(22px,3vw,28px)} h3{font-size:18px}
+p{margin:0}
+.envoltura{max-width:1080px;margin:0 auto;padding-inline:20px}
+header{border-bottom:1px solid var(--linea)}
+header .envoltura{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.marca{text-decoration:none;color:var(--tinta)}
+.marca span{font-family:'Playwrite ES',cursive;font-size:24px;line-height:1.6;-webkit-text-stroke:.9px currentColor;paint-order:stroke fill}
+.marca b{font-weight:400;color:var(--rojo);-webkit-text-stroke-color:var(--rojo)}
+header nav{display:flex;gap:18px;font-weight:700;font-size:15px}
+header nav a{color:var(--tinta);text-decoration:none} header nav a:hover{color:var(--azul)}
+@media (max-width:620px){header nav a.secundario{display:none}}
+main{padding-block:22px 56px}
+.migas{font-size:14px;color:var(--gris);margin-bottom:18px}
+.migas a{color:var(--gris)}
+.etiqueta{display:inline-block;font:700 13px 'Nunito',sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:var(--azul);margin-bottom:10px}
+.entrada{margin-top:12px;font-size:18px;color:var(--gris);max-width:44em}
+.boton{display:flex;align-items:center;gap:14px;padding:15px 18px;border-radius:14px;font:700 17px/1.3 'Nunito',sans-serif;text-decoration:none;border:2px solid transparent}
+.boton small{display:block;font-weight:600;font-size:14px;opacity:.85}
+.boton svg{flex:none}
+.boton.principal{background:var(--amarillo);color:#1d2330;box-shadow:0 3px 0 var(--amarillo-osc)}
+.boton.secundario{background:var(--hoja);color:var(--tinta);border-color:var(--linea)}
+.boton:hover{transform:translateY(-1px)}
+.boton:focus-visible,.tarjeta:focus-visible,.grupo:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+/* Cursos (mismas tarjetas que la portada) */
+:root{--azul-texto:#2457b0;--rojo-suave:#fdecee;--rojo-texto:#b42a37;--sombra-suave:0 4px 14px rgba(29,35,48,.07)}
+@media (prefers-color-scheme:dark){:root{--azul-texto:#9cc1ff;--rojo-suave:#3a2228;--rojo-texto:#ff9aa3;--sombra-suave:0 4px 14px rgba(0,0,0,.35)}}
+.cursos-fichas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:32px}
+@media (max-width:860px){.cursos-fichas{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}}
+@media (max-width:540px){.cursos-fichas{grid-template-columns:minmax(0,1fr)}}
+.curso-tarjeta{background:var(--hoja);border:1px solid var(--linea);border-radius:20px;padding:20px 20px 22px;display:flex;flex-direction:column;gap:10px;box-shadow:var(--sombra-suave)}
+.curso-tarjeta h2{margin:0 0 4px;font-size:22px}
+.curso-asig{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 14px 0 16px;border-radius:14px;text-decoration:none}
+.asig-nombre{flex:1 1 auto;font:600 17px 'Fredoka','Nunito',sans-serif}
+.asig-flecha{flex:none}
+.asig-matematicas{background:var(--azul-suave);color:var(--azul-texto)}
+.asig-lengua{background:var(--rojo-suave);color:var(--rojo-texto)}
+a.curso-asig:hover{box-shadow:inset 0 0 0 2px currentColor}
+a.curso-asig:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+.todas{margin-top:28px;font-weight:700;font-size:18px}
+footer{border-top:1px solid var(--linea);padding-block:26px;color:var(--gris);font-size:14px}
+footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+</style>
+</head>
+<body>
+<header><div class="envoltura">
+  <a class="marca" href="/" aria-label="Fábrica de fichas, inicio"><span><b>F</b>ábrica de <b>f</b>ichas</span></a>
+  <nav aria-label="Secciones"><a href="/fichas/">Fichas gratis</a><a class="secundario" href="/#descargar">La cartilla</a><a class="secundario" href="/ciclo-del-agua/">Ciclo del agua</a></nav>
+</div></header>
+<main><div class="envoltura">
+<h1>Esta ficha ya no está aquí</h1>
+<p class="entrada">Puede que la estemos mejorando. Tenemos muchas más, gratis y en PDF.</p>
+<div class="cursos-fichas">
+  <div class="curso-tarjeta"><h2>1.º Primaria</h2><a class="curso-asig asig-matematicas" href="/fichas/1-primaria/matematicas/" data-umami-event="Abre grupo de fichas" data-umami-event-grupo="1-mates"><span class="asig-nombre">Matemáticas</span><svg class="asig-flecha" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a class="curso-asig asig-lengua" href="/fichas/1-primaria/lengua/" data-umami-event="Abre grupo de fichas" data-umami-event-grupo="1-lengua"><span class="asig-nombre">Lengua</span><svg class="asig-flecha" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+  <div class="curso-tarjeta"><h2>2.º Primaria</h2><a class="curso-asig asig-matematicas" href="/fichas/2-primaria/matematicas/" data-umami-event="Abre grupo de fichas" data-umami-event-grupo="2-mates"><span class="asig-nombre">Matemáticas</span><svg class="asig-flecha" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a class="curso-asig asig-lengua" href="/fichas/2-primaria/lengua/" data-umami-event="Abre grupo de fichas" data-umami-event-grupo="2-lengua"><span class="asig-nombre">Lengua</span><svg class="asig-flecha" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+  <div class="curso-tarjeta"><h2>3.º Primaria</h2><a class="curso-asig asig-matematicas" href="/fichas/3-primaria/matematicas/" data-umami-event="Abre grupo de fichas" data-umami-event-grupo="3-mates"><span class="asig-nombre">Matemáticas</span><svg class="asig-flecha" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a class="curso-asig asig-lengua" href="/fichas/3-primaria/lengua/" data-umami-event="Abre grupo de fichas" data-umami-event-grupo="3-lengua"><span class="asig-nombre">Lengua</span><svg class="asig-flecha" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+  <div class="curso-tarjeta"><h2>4.º Primaria</h2><a class="curso-asig asig-matematicas" href="/fichas/4-primaria/matematicas/" data-umami-event="Abre grupo de fichas" data-umami-event-grupo="4-mates"><span class="asig-nombre">Matemáticas</span><svg class="asig-flecha" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a class="curso-asig asig-lengua" href="/fichas/4-primaria/lengua/" data-umami-event="Abre grupo de fichas" data-umami-event-grupo="4-lengua"><span class="asig-nombre">Lengua</span><svg class="asig-flecha" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+  <div class="curso-tarjeta"><h2>5.º Primaria</h2><a class="curso-asig asig-matematicas" href="/fichas/5-primaria/matematicas/" data-umami-event="Abre grupo de fichas" data-umami-event-grupo="5-mates"><span class="asig-nombre">Matemáticas</span><svg class="asig-flecha" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a class="curso-asig asig-lengua" href="/fichas/5-primaria/lengua/" data-umami-event="Abre grupo de fichas" data-umami-event-grupo="5-lengua"><span class="asig-nombre">Lengua</span><svg class="asig-flecha" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+  <div class="curso-tarjeta"><h2>6.º Primaria</h2><a class="curso-asig asig-matematicas" href="/fichas/6-primaria/matematicas/" data-umami-event="Abre grupo de fichas" data-umami-event-grupo="6-mates"><span class="asig-nombre">Matemáticas</span><svg class="asig-flecha" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a class="curso-asig asig-lengua" href="/fichas/6-primaria/lengua/" data-umami-event="Abre grupo de fichas" data-umami-event-grupo="6-lengua"><span class="asig-nombre">Lengua</span><svg class="asig-flecha" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+</div>
+<p class="todas"><a href="/fichas/">Ver todas las fichas</a></p>
+</div></main>
+<footer><div class="envoltura"><span>© 2026 Fábrica de fichas</span><span>¿Dudas o sugerencias? Escríbenos a <a class="correo-contacto" data-umami-event="Escribe al correo">hola (arroba) fabricadefichas.es</a></span><span>Fichas gratis para imprimir · <a href="/">fabricadefichas.es</a></span></div></footer>
+</body>
+</html>
